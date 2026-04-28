@@ -1,0 +1,83 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Investigation 1: ADC and Temperature Sensors</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; max-width: 900px; margin: 0 auto; padding: 20px; background-color: #f4f7f6; }
+        .wizard-card { background: white; padding: 30px; border-radius: 10px; shadow: 0 4px 6px rgba(0,0,0,0.1); margin-bottom: 20px; border-left: 5px solid #27ae60; }
+        h1 { color: #2c3e50; text-align: center; }
+        .q-box { margin-bottom: 20px; padding: 15px; background: #fafafa; border: 1px solid #eee; }
+        .q-text { font-weight: bold; color: #34495e; }
+        textarea, input { width: 100%; padding: 10px; margin-top: 10px; border: 1px solid #ccc; border-radius: 4px; }
+        .code-area { font-family: 'Courier New', monospace; background: #2d3436; color: #dfe6e9; height: 200px; }
+        .ref { font-size: 0.8em; color: #95a5a6; }
+    </style>
+</head>
+<body>
+    <h1>Investigation 1: Analog Data Acquisition</h1>
+    <p><strong>Topic:</strong> ADC Interfacing & Temperature Sensing Technologies</p>
+
+    <div class="wizard-card">
+        <div class="q-box">
+            <span class="q-text">1. Define the 10-bit ADC range. If an Arduino reads a voltage of 2.5V on Pin A0 (Vcc=5V), what is the expected integer return value of <code>analogRead()</code>?</span>
+            <input type="text" placeholder="Enter calculation and result...">
+            <span class="ref">[Ref: Course Material Page-170]</span>
+        </div>
+
+        <div class="q-box">
+            <span class="q-text">2. Name the four types of temperature sensors discussed in the course. Which one is "Self-Powered"?</span>
+            <textarea placeholder="List sensors and identify the self-powered type..."></textarea>
+            <span class="ref">[Ref: Course Material Page-171]</span>
+        </div>
+
+        <div class="q-box">
+            <span class="q-text">3. Explain the relationship between resistance and temperature in an NTC Thermistor.</span>
+            <textarea placeholder="Describe the curve and coefficient..."></textarea>
+            <span class="ref">[Ref: Course Material Page-172, 174]</span>
+        </div>
+
+        <div class="q-box">
+            <span class="q-text">4. Why is a "fixed resistor" required when interfacing a Thermistor to an Arduino ADC pin?</span>
+            <input type="text" placeholder="Explain the voltage divider purpose...">
+            <span class="ref">[Ref: Course Material Page-172]</span>
+        </div>
+
+        <div class="q-box">
+            <span class="q-text">5. Contrast the LM35 and Thermocouple in terms of "Linearity". Which provides a more linear output?</span>
+            <input type="text" placeholder="Your comparison...">
+            <span class="ref">[Ref: Course Material Page-171, 177]</span>
+        </div>
+
+        <div class="q-box">
+            <span class="q-text">6. Sketch Writing: Initialize a variable for a Thermistor on Pin A3 and write the <code>setup()</code> to enable Serial communication.</span>
+            <textarea class="code-area">void setup() { 
+    // Your code here 
+}</textarea>
+        </div>
+
+        <div class="q-box">
+            <span class="q-text">7. In the NTC B-parameter equation, what unit must the temperature be in for accurate calculation?</span>
+            <input type="text" placeholder="Celsius, Kelvin, or Fahrenheit?">
+            <span class="ref">[Ref: Course Material Page-173]</span>
+        </div>
+
+        <div class="q-box">
+            <span class="q-text">8. Sketch Writing: Write the line of code to read the analog value from Pin A3 and store it in an integer named <code>sensorVal</code>.</span>
+            <input type="text" placeholder="int sensorVal = ...">
+        </div>
+
+        <div class="q-box">
+            <span class="q-text">9. If an LM35 provides 10mV per degree Celsius, calculate the output voltage at 30°C.</span>
+            <input type="text" placeholder="Calculation...">
+            <span class="ref">[Ref: Course Material Page-177]</span>
+        </div>
+
+        <div class="q-box">
+            <span class="q-text">10. Complete the logic: How many different digital voltage steps can a 10-bit ADC differentiate between 0V and 5V?</span>
+            <input type="text" placeholder="Number of steps...">
+        </div>
+    </div>
+    <button onclick="window.print()">Submit & Print Investigation</button>
+</body>
+</html>
